@@ -32,26 +32,29 @@ I'm currently developing my skills in Python and Web Development, one step at a 
 
 ### 🚀 My Featured Projects
 
-<p align="center">
+#### 🐍 Student Grades - Python Project
+
+A Python project related to managing student grades.
+
+<p>
   <a href="https://github.com/khaledalyamani/student-grades">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=khaledalyamani&repo=student-grades&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/khaledalyamani/1st-Project">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=khaledalyamani&repo=1st-Project&theme=tokyonight&hide_border=true" />
+    <img src="https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
-**🐍 Student Grades**
+#### 🌐 My First Website
 
-A Python project for managing student grades and calculating averages.
+My personal website built using HTML and CSS.
 
-[View Project on GitHub](https://github.com/khaledalyamani/student-grades)
+<p>
+  <a href="https://khaledalyamani.github.io/1st-Project/" target="_blank">
+    <img src="https://img.shields.io/badge/Visit_My_Website-00C7B7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
 
-**🌐 My First Website**
-
-A website project built using HTML and CSS.
-
-[View Project on GitHub](https://github.com/khaledalyamani/1st-Project)
+  <a href="https://github.com/khaledalyamani/1st-Project">
+    <img src="https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
