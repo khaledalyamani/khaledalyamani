@@ -5,7 +5,7 @@
 
 <br>
 
-# `KHALED ALYAMANI`
+# KHALED ALYAMANI
 
 ### ⚡ SELF-TAUGHT DEVELOPER ⚡
 
@@ -15,11 +15,11 @@
 
 <br>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+---
 
 </div>
 
-<h2 align="center">╭・💠 ABOUT ME ・╮</h2>
+<h2 align="center">💠 ABOUT ME</h2>
 
 <div align="center">
 
@@ -27,16 +27,18 @@
 
 </div>
 
-- 👋 Hello! I'm Khaled Alyamani.
+Hello! I'm **Khaled Alyamani**, a self-taught developer passionate about programming and web development.
+
+- 👋 I'm Khaled Alyamani.
 - 💻 I'm a self-taught developer.
-- 🐍 Currently exploring Python.
-- 🌐 Learning how to build websites with HTML and CSS.
-- 🚀 I enjoy creating projects and improving my skills.
-- 📚 Every day is a new opportunity to learn.
+- 🐍 Currently learning Python.
+- 🌐 Exploring web development with HTML and CSS.
+- 🚀 Building projects and improving my programming skills.
+- 📚 Always learning something new.
 
 ---
 
-<h2 align="center">╭・⚡ TECH ARSENAL ・╮</h2>
+<h2 align="center">⚡ TECH ARSENAL</h2>
 
 <div align="center">
 
@@ -51,24 +53,24 @@
 
 ---
 
-<h2 align="center">╭・🚀 FEATURED PROJECTS ・╮</h2>
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
 <table>
-<tr>
-<td width="50%" valign="top">
+  <tr>
+    <td width="50%" valign="top">
 
-<h3>📊 Student Grades</h3>
+### 📊 Student Grades
 
-A Python project focused on student grades.
+A Python project focused on managing student grades.
 
 **Language:** Python
 
 <a href="https://github.com/khaledalyamani/student-grades">⟶ EXPLORE PROJECT</a>
 
-</td>
-<td width="50%" valign="top">
+    </td>
+    <td width="50%" valign="top">
 
-<h3>🌐 My First Website</h3>
+### 🌐 My First Website
 
 My first step into the world of web development.
 
@@ -78,32 +80,32 @@ My first step into the world of web development.
 
 <br>
 
-<a href="https://github.com/khaledalyamani/1st-Project">⟶ VIEW SOURCE</a>
+<a href="https://github.com/khaledalyamani/1st-Project">⟶ VIEW SOURCE CODE</a>
 
-</td>
-</tr>
+    </td>
+  </tr>
 </table>
 
 ---
 
-<h2 align="center">╭・🗺️ MY DEVELOPER JOURNEY ・╮</h2>
+<h2 align="center">🗺️ MY DEVELOPER JOURNEY</h2>
 
 <div align="center">
 
 | STATUS | MILESTONE |
 |:---:|:---|
-| 🟢 | Start learning Python |
-| 🟢 | Explore HTML and CSS |
-| 🟢 | Build my first projects |
-| 🔵 | Improve my Python skills |
-| 🔵 | Learn JavaScript |
-| 🔵 | Explore advanced web development |
+| 🟢 | Started learning Python |
+| 🟢 | Explored HTML and CSS |
+| 🟢 | Built my first projects |
+| 🔵 | Improving my Python skills |
+| 🔵 | Planning to learn JavaScript |
+| 🔵 | Exploring advanced web development |
 
 </div>
 
 ---
 
-<h2 align="center">╭・🎯 WHAT'S NEXT? ・╮</h2>
+<h2 align="center">🎯 WHAT'S NEXT?</h2>
 
 ```python
 my_goals = [
@@ -114,12 +116,12 @@ my_goals = [
 ]
 
 for goal in my_goals:
-    print("Working on:", goal)
+    print(f"Working on: {goal}")
 ```
 
 ---
 
-<h2 align="center">╭・💡 DEVELOPER MINDSET ・╮</h2>
+<h2 align="center">💡 DEVELOPER MINDSET</h2>
 
 <div align="center">
 
@@ -127,7 +129,7 @@ for goal in my_goals:
 
 <br>
 
-<kbd> CODE </kbd> ➜ <kbd> LEARN </kbd> ➜ <kbd> BUILD </kbd> ➜ <kbd> REPEAT </kbd>
+<kbd>CODE</kbd> ➜ <kbd>LEARN</kbd> ➜ <kbd>BUILD</kbd> ➜ <kbd>REPEAT</kbd>
 
 <br><br>
 
@@ -152,3 +154,4 @@ for goal in my_goals:
 <sub>Designed with curiosity and built with code 💙</sub>
 
 </div>
+
