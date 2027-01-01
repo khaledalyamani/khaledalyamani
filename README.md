@@ -15,7 +15,7 @@
 
 <br>
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 </div>
 
@@ -25,14 +25,37 @@
 
 <img src="assets/coding.svg" width="90%" alt="Coding illustration">
 
-</div>
+<br><br>
 
-- 👋 Hello! I'm Khaled Alyamani.
-- 💻 I'm a self-taught developer.
-- 🐍 Currently exploring Python.
-- 🌐 Learning how to build websites with HTML and CSS.
-- 🚀 I enjoy creating projects and improving my skills.
-- 📚 Every day is a new opportunity to learn.
+### 👋 Hello, I'm Khaled Alyamani!
+
+**A self-taught developer passionate about technology, programming, and creativity.**
+
+<br>
+
+💻 &nbsp; Exploring the world of software development.
+
+<br><br>
+
+🐍 &nbsp; Currently learning and practicing Python.
+
+<br><br>
+
+🌐 &nbsp; Building my web development skills with HTML & CSS.
+
+<br><br>
+
+🚀 &nbsp; Creating projects and turning ideas into code.
+
+<br><br>
+
+📚 &nbsp; Always curious, always learning, and always improving.
+
+<br><br>
+
+**✨ Small steps today, bigger projects tomorrow.**
+
+</div>
 
 ---
 
@@ -42,17 +65,17 @@
 
 ### 💻 LANGUAGES & TECHNOLOGIES
 
-<img src="https://skillicons.dev/icons?i=python,html,css&theme=dark" alt="Python, HTML and CSS icons">
+<img src="https://skillicons.dev/icons?i=python,html,css&theme=dark" alt="Python, HTML and CSS">
 
 <br><br>
 
 ### 🔮 FUTURE LEARNING
 
-<img src="https://skillicons.dev/icons?i=javascript&theme=dark" alt="JavaScript icon">
+<img src="https://skillicons.dev/icons?i=javascript&theme=dark" alt="JavaScript">
 
-<br>
+<br><br>
 
-<sub>Learning • Practicing • Improving</sub>
+<sub>LEARNING • PRACTICING • IMPROVING</sub>
 
 </div>
 
@@ -64,9 +87,10 @@
 
 <table>
 <tr>
+
 <td width="50%" align="center" valign="top">
 
-<img src="assets/student-grades-cover.svg" width="100%" alt="Student Grades Project Cover">
+<img src="https://placehold.co/600x300/101827/38BDF8/png?text=STUDENT+GRADES%0APYTHON+PROJECT" width="100%" alt="Student Grades Project Cover">
 
 <br>
 
@@ -92,7 +116,7 @@ A Python project focused on student grades.
 
 <td width="50%" align="center" valign="top">
 
-<img src="assets/first-website-cover.svg" width="100%" alt="First Website Project Cover">
+<img src="https://placehold.co/600x300/17132B/A78BFA/png?text=MY+FIRST+WEBSITE%0AHTML+%26+CSS" width="100%" alt="My First Website Project Cover">
 
 <br>
 
@@ -121,6 +145,7 @@ My first step into the world of web development.
 <sub>HTML & CSS PROJECT</sub>
 
 </td>
+
 </tr>
 </table>
 
@@ -186,7 +211,7 @@ for goal in my_goals:
 **Keep learning. Keep creating. Keep coding.**
 
 <a href="https://github.com/khaledalyamani">
-  Explore my GitHub profile
+Explore my GitHub profile
 </a>
 
 <br><br>
