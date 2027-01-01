@@ -23,37 +23,21 @@
 
 <div align="center">
 
-<img src="assets/coding.svg" width="90%" alt="Coding illustration">
-
-<br><br>
+<img src="assets/coding.svg" width="85%" alt="Coding illustration">
 
 ### 👋 Hello, I'm Khaled Alyamani!
 
-**A self-taught developer passionate about technology, programming, and creativity.**
+I'm a self-taught developer passionate about programming and web development.
 
-<br>
+🐍 Currently learning Python and improving my programming skills.
 
-💻 &nbsp; Exploring the world of software development.
+🌐 Exploring web development using HTML and CSS.
 
-<br><br>
+🚀 Building projects, gaining experience, and turning ideas into code.
 
-🐍 &nbsp; Currently learning and practicing Python.
+📚 Always learning, creating, and growing as a developer.
 
-<br><br>
-
-🌐 &nbsp; Building my web development skills with HTML & CSS.
-
-<br><br>
-
-🚀 &nbsp; Creating projects and turning ideas into code.
-
-<br><br>
-
-📚 &nbsp; Always curious, always learning, and always improving.
-
-<br><br>
-
-**✨ Small steps today, bigger projects tomorrow.**
+**✨ Learning today, building tomorrow.**
 
 </div>
 
