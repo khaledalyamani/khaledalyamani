@@ -156,17 +156,22 @@ My first step into the world of web development.
 
 <h2 align="center">╭・🎯 WHAT'S NEXT? ・╮</h2>
 
-```python
-my_goals = [
-    "Master Python fundamentals",
-    "Build more creative projects",
-    "Learn JavaScript",
-    "Improve my web development skills"
-]
+<div align="center">
 
-for goal in my_goals:
-    print("Working on:", goal)
-```
+### 🚀 MY DEVELOPMENT GOALS
+
+| 💡 | MY NEXT GOALS |
+|:---:|:---|
+| 🐍 | Master Python fundamentals |
+| 💻 | Build more creative projects |
+| ⚡ | Learn JavaScript |
+| 🌐 | Improve my web development skills |
+
+<br>
+
+**One step at a time. Always moving forward.**
+
+</div>
 
 ---
 
