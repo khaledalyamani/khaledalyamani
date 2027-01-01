@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="300" rx="20" fill="url(#bg)"/>
+  <rect x="30" y="30" width="840" height="240" rx="14"
+        fill="#081426" stroke="#38bdf8" stroke-opacity=".5"/>
+
+  <path d="M30 65V44Q30 30 44 30H856Q870 30 870 44V65Z" fill="#243b55"/>
+
+  <circle cx="55" cy="48" r="6" fill="#f87171"/>
+  <circle cx="77" cy="48" r="6" fill="#fbbf24"/>
+  <circle cx="99" cy="48" r="6" fill="#4ade80"/>
+
+  <text x="60" y="115" fill="#818cf8" font-family="monospace" font-size="22"># Keep learning</text>
+  <text x="60" y="160" fill="#38bdf8" font-family="monospace" font-size="24">name =</text>
+  <text x="175" y="160" fill="#4ade80" font-family="monospace" font-size="24">"Khaled"</text>
+  <text x="60" y="205" fill="#38bdf8" font-family="monospace" font-size="24">print(</text>
+  <text x="155" y="205" fill="#fbbf24" font-family="monospace" font-size="24">"Code. Learn. Build."</text>
+  <text x="485" y="205" fill="#38bdf8" font-family="monospace" font-size="24">)</text>
+</svg>
